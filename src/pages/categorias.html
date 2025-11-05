@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechStore Pro - Productos Destacados</title>
+  <link rel="stylesheet" href="../style/output.css">
+  
+</head>
+<body class="space-y-4">
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center relative">
+    <!-- Logo mejorado coherente con carrito.html -->
+                <div class=" flex items-center">
+                    <div class="bg-linear-to-r from-blue-600 to-purple-600 text-white px-3 py-2 rounded-lg mr-3">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                        <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                    </svg>
+                    </div>
+                    <h1 class="text-2xl font-bold bg-linear-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                        <a href="../pages/index.html">TechStore Pro</a>
+                    </h1>
+                </div>
+    <!-- menu .html -->
+                <label for="menuresponsive" class="cursor-pointer text-5xl md:hidden">=</label>
+                <input type="checkbox" id="menuresponsive" class="peer sr-only">
+
+                <div class=" md:text-gray-700 absolute right-18 top-18 z-99 hidden bg-white/45 shadow shadow-black border-none backdrop-filter backdrop-blur-md rounded-2xl p-4 peer-checked:flex peer-checked:flex-col md:peer-checked:flex md:peer-checked:flex-row md:static md:flex md:space-x-6 space-y-5 md:space-y-0 md:shadow-none md:bg-transparent">
+                    <a href="index.html" class=" hover:text-blue-600 font-medium transition-colors duration-200 relative group">Inicio
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-200 group-hover:w-full"></span>
+                    </a>
+                    <a href="./productos.html" class=" hover:text-blue-600 font-medium transition-colors duration-200 relative group">Productos
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-200 group-hover:w-full"></span>
+                    </a>
+                    <a href="./categorias.html" class=" hover:text-blue-600 font-medium transition-colors duration-200 relative group">Categorías
+                        <span class="absolute -bottom-1 left-0 w-full h-0.5 bg-blue-600 transition-all duration-200 group-hover:w-full"></span>
+                    </a>
+                    <a href="./contactos.html" class=" hover:text-blue-600 font-medium transition-colors duration-200 relative group">Contacto
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-600 transition-all duration-200 group-hover:w-full"></span>
+                    </a>
+                </div>
+    <!-- Cart and Mobile Menu MEJORADOS -->
+                <div class="flex items-center space-x-4">
+    <!-- ICONO DE CARRITO MEJORADO - coherente con carrito.html -->
+                    <a href="#" class="cart-icon relative group p-2.5 hover:bg-linear-to-r hover:from-blue-50 hover:to-indigo-50 rounded-xl transition-all duration-300 transform hover:scale-105">
+                        <svg class="w-6 h-6 text-gray-700 group-hover:text-blue-600 transition-all duration-300 group-hover:rotate-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-1.1 5M7 13l-1.1 5m0 0h1.1m0-5v5m0 0h10m-10 0a2 2 0 104 0m6 0a2 2 0 100 4"/>
+                        </svg>
+                    <!-- Contador con efecto pulso mejorado -->
+                        <span id="cart-counter" class="cart-counter-pulse absolute -top-2 -right-2 bg-linear-to-r from-red-500 via-pink-500 to-red-600 text-white text-xs font-bold rounded-full min-w-5 h-5 flex items-center justify-center px-1 shadow-lg border-2 border-white">0</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+  <!-- Productos Destacados -->
+  <section class="max-w-7xl mx-auto py-16 px-6">
+    <h3 class="text-2xl font-bold text-center mb-10">Productos Destacados</h3>
+    <p class="text-center text-gray-600 mb-10">Los productos más populares de nuestra tienda</p>
+
+    <div class="grid gap-8 md:grid-cols-3">
+      <!-- Producto 1 -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded">HOT</span>
+        <img src="https://www.acerstore.cl/cdn/shop/articles/screen-shot.png?v=1734023570" alt="MacBook Pro M3" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Notebook Gamer Nitro V15 RTX 5060 </h4>
+          <p class="text-gray-600 text-sm mb-2">Notebook Gamer Nitro V15 ANV15-52-96J3-1 / Intel® Core™ i9 13900H / NVIDIA® GeForce® RTX 5060 / 32GB RAM / 1TB SSD / 15,6" FHD 1920 x 1080</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$1.999.990</span>
+            <span class="text-indigo-600 text-xl font-bold">$1.599.990</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+      <!-- Producto 2 de portatiles -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+
+        <span class="absolute top-2 left-2 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded">HOT</span>
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8" alt="MacBook Pro M3" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">MacBook Pro M3</h4>
+          <p class="text-gray-600 text-sm mb-2">Potencia profesional para creadores y desarrolladores, mejorando la prucdutividad en el trabajo, proyectos y estudios</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$2,899,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$2,499,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+       <!-- Producto 3 de portatiles -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded">HOT</span>
+        <img src="https://i3.ytimg.com/vi/nf6QRjrQbnY/maxresdefault.jpg" alt="MacBook Pro M3" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Portátil Gamer ASUS TUF </h4>
+          <p class="text-gray-600 text-sm mb-2"> 15.6" FA506NCG - AMD Ryzen 7 - RAM 16GB - Disco 512GB - RTX 3050, ESTO PERMITE UN MEJOR CONTENIDO PARA NUESTROS USUARIOS</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$5,099,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$3,649,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+       <!-- Producto 4 de portatiles -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded">HOT</span>
+        <img src="https://continentalsuppliers.com/wp-content/uploads/2024/04/pc-gmaer.webp" alt="MacBook Pro M3" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">iBUYPOWER Y60 </h4>
+          <p class="text-gray-600 text-sm mb-2">  Computadora de escritorio negra para juegos Y60BI9N4702 (Intel Core i9 14900KF, RTX 4070 12GB, 32GB DDR5 5600 RGB (16x2), NVME de 2 TB, WiFi listo, Windows 11 Home), </p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$5,099,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$3,649,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+       <!-- Producto  5 de portatiles -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded">HOT</span>
+        <img src="https://exitocol.vtexassets.com/arquivos/ids/31382508/Computador-Portatil-HP-AMD-Ryzen-7-7730U-RAM-16-GB-1-TB-SSD-15-fc0030la-3625454_a.jpg?v=638962521994700000" alt="MacBook Pro M3" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Portatil HP</h4>
+          <p class="text-gray-600 text-sm mb-2">  AMD Ryzen 7 7730U RAM 16 GB 1 TB SSD 15fc0030la, Eata regerencia es la mejor y más potente para trabajo de oficina y para los estudios de nustros usuario facilitando todo en solo equipo</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$3,500,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$2,399,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+      <!-- Producto  6 de portatiles -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded">HOT</span>
+        <img src="https://cdn.chotot.com/K1NODhXSBXzu1JgaTOIrZ5i6GCP40jr_puOwbJm6alE/preset:listing/plain/67d7f43999e5cc9ddd6f6e40845bd3d9-2952330803288880166.jpg" alt="lenovo" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Lenovo</h4>
+          <p class="text-gray-600 text-sm mb-2">Portátil Lenovo Ideapad Slim 3 | Intel Core i5 Serie H | 24GB de RAM | 512GB SSD de Almacenamiento | Windows 11 | Pantalla 15.3 pulgadas | IP Slim 3 | Computador Portátil</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$3,599,990</span>
+            <span class="text-indigo-600 text-xl font-bold">$2,299,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+
+
+
+
+      <!-- Producto  1 de celulares-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-green-500 text-white text-xs font-semibold px-2 py-1 rounded">NEW</span>
+        <img src="https://static0.xdaimages.com/wordpress/wp-content/uploads/2023/09/iphone-15-pro-max-apple-watch-202305738.jpg" alt="iPhone 15 Pro" class=" h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">iPhone 15 Pro</h4>
+          <p class="text-gray-600 text-sm mb-2">El smartphone más avanzado con chip A17 Pro, nuestros equipos ofrecen una calidad superior al resto y promete durabilidad mas estilo.  </p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$1,399,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$1,199,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+
+        <!-- Producto   2 de celulares-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-green-500 text-white text-xs font-semibold px-2 py-1 rounded">NEW</span>
+        <img src="https://www.oppo.com/content/dam/oppo/product-asset-library/a/a5-series-en/v3-green/assets/images-ksp-mo-ksp-2-1.jpg.webp?v=1746683570000" alt="iPhone 15 Pro" class=" h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">OPPO A5 5G</h4>
+          <p class="text-gray-600 text-sm mb-2">Protección IP65 contra Agua y Polvo
+                  Resistencia de Grado Militar
+                  Gran Batería de 6000 mAh
+                  Carga Rápida 45W SUPERVOOCTM
+                  Pantalla Ultrabrillante de 120 Hz</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$1,999,990</span>
+            <span class="text-indigo-600 text-xl font-bold">$999,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+
+       <!-- Producto  3 de celulares-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-green-500 text-white text-xs font-semibold px-2 py-1 rounded">NEW</span>
+        <img src="https://de2kqc9pq55cj.cloudfront.net/fit-in/700x700/filters:fill(FFFFFF):quality(90):format(webp)/_img_productos/xiaomi-redmi-note-14-8gb-256gb-fb-negro-.jpg" alt="iPhone 15 Pro" class=" h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Redmi note 14s</h4>
+          <p class="text-gray-600 text-sm mb-2">4g 6,67 256gb 8gb Ram Cámara 108mpx - Color Negro, Con nuestros equipo ofrecen una calidad de alta gama y el usuario lo merece.</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$1,499,990</span>
+            <span class="text-indigo-600 text-xl font-bold">$999,990</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>  
+
+      <!-- Producto  4 de celulares-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-green-500 text-white text-xs font-semibold px-2 py-1 rounded">NEW</span>
+        <img src="https://m.media-amazon.com/images/I/71FNbHfEpsL.jpg" alt="iPhone 15 Pro" class=" h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">I25 Ultra Smartphone</h4>
+          <p class="text-gray-600 text-sm mb-2">  16 GB de RAM, 512 GB de almacenamiento, batería de 7000 mAh, pantalla de 6.99 pulgadas, Android 14, lápiz óptico incorporado, rendimiento y potencia máximos (morado)</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$2,399,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$1,999,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>  
+      <!-- Producto  5 de celulares-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-green-500 text-white text-xs font-semibold px-2 py-1 rounded">NEW</span>
+        <img src="data:image/jpeg;base64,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" alt="iPhone 15 Pro" class=" h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Motorola Moto G Power 5G</h4>
+          <p class="text-gray-600 text-sm mb-2"> | 2024 | Desbloqueado | Hecho para US 8+128GB | Cámara de 50MP | Lila pálido | Mejor calidad en los materiales | Calificado por los usuarios como facil de manejar |</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$1,000,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$799,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>  
+      <!-- Producto  6 de celulares-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-green-500 text-white text-xs font-semibold px-2 py-1 rounded">NEW</span>
+        <img src="data:image/jpeg;base64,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" alt="iPhone 15 Pro" class=" h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">XIAOMI</h4>
+          <p class="text-gray-600 text-sm mb-2">Celular Redmi Note 14 Pro Plus 5G 256GB | 8GB RAM | Cámara Posterior 200 MP + 8MP +2MP | Cámara Frontal 20MP | Pantalla 6,67" Pulgadas | Snapdragon 7s Gen 3</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$3,399,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$1,599,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div> 
+  
+
+
+
+
+      <!-- Producto 1 para la pc -->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs font-semibold px-2 py-1 rounded">-15%</span>
+        <img src="https://www.tutkit.com/storage/media/blog/06jun/2024/Undervolting_der_Grafikkarte_RTX_4070_Super.webp" alt="RTX 4070 Super" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">RTX 4070 Super</h4>
+          <p class="text-gray-600 text-sm mb-2">ASUS La tarjeta gráfica Prime GeForce RTX 4070 Super OC Edition 12GB GDDR6X lista para SFF (PCIe® 4.0, 12GB GDDR6X, DLSS 3, HDMI 2.1a, DisplayPort™ 1.4a), Lo mejor para los gamers</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$699,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$599,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+
+      <!-- Producto 2 para la pc-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs font-semibold px-2 py-1 rounded">-15%</span>
+        <img src="https://multimedia.bbycastatic.ca/multimedia/products/1500x1500/156/15666/15666239.png" alt="RTX 4070 Super" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">HUANUO Dual Monitor Stand</h4>
+          <p class="text-gray-600 text-sm mb-2">Full Adjustable Monitor Desk Mount Swivel Vesa Bracket with C Clamp, Grommet Mounting Base for 13 to 32 Inch Computer Screens - Each Arm Holds 4.4 to 19.8lbs</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$699,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$470,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+
+      <!-- Producto 3 para la pc-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs font-semibold px-2 py-1 rounded">-15%</span>
+        <img src="https://http2.mlstatic.com/D_NQ_NP_633030-MLA94052187669_102025-O.webp" alt="RTX 4070 Super" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Silla Gamer</h4>
+          <p class="text-gray-600 text-sm mb-2">silla de computadora con reposapiés y respaldo alto ergonómico, sillas de jugador grandes y altas con soporte lumbar de masaje, silla giratoria de 360° para</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$799,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$399,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+
+      <!-- Producto 4 para la pc-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs font-semibold px-2 py-1 rounded">-15%</span>
+        <img src="https://assets.encargomio.com/img/products/Redragon_Mouse_para_/16970566977.jpg" alt="RTX 4070 Super" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Maus Gamer</h4>
+          <p class="text-gray-600 text-sm mb-2">ratones negros para juegos de PC con retroiluminación RGB, 7 botones macro programables, máximo 12800 DPI, frecuencia de sondeo de 1000Hz, mouse óptico con cable, muy comodo desde el inicio de su uso como usuario y mejor calidad</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$159,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$99,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+
+      <!-- Producto 5 para la pc-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs font-semibold px-2 py-1 rounded">-15%</span>
+        <img src="https://media.kingston.com/kingston/hero/ktc-hero-ssd-snv3s-lg.jpg" alt="RTX 4070 Super" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Disco duro</h4>
+          <p class="text-gray-600 text-sm mb-2">Kingston NV3 1TB M.2 2280 NVMe SSD | PCIe 4.0 Gen 4x4 | Hasta 6000 MB/s | SNV3S/1000G | Mejor calidad y durabilidad al maximo | Lo mejor para los usuarios | Esta nueva tecnologia ayuda al usuario tener la plena confinza en nustras productos |</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$499,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$399,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+
+      <!-- Producto 6 para la pc-->
+      <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition relative">
+        <span class="absolute top-2 left-2 bg-red-600 text-white text-xs font-semibold px-2 py-1 rounded">-25%</span>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBkT-vL2_gDftxdRK2oGfiEsSMtKQNvyLxLQ&s" alt="RTX 4070 Super" class="h-48 w-full object-cover">
+        <div class="p-6">
+          <h4 class="font-semibold mb-1">Intel Core i9-14900K (3,2 GHz / 5,8 GHz)</h4>
+          <p class="text-gray-600 text-sm mb-2">Procesador 24 núcleos (8 núcleos de rendimiento + 16 núcleos eficientes) 32 subprocesos Socket 1700 Caché L3 36 MB Gráficos Intel UHD 770 de 0,010 micras (versión en caja sin ventilador - garantía Intel de 3 años)</p>
+          <p class="text-yellow-400 mb-2">★★★★★</p>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-gray-400 line-through">$2,199,000</span>
+            <span class="text-indigo-600 text-xl font-bold">$1,599,000</span>
+          </div>
+          <button class="bg-indigo-600 text-white w-full py-2 rounded-md hover:bg-indigo-700">Comprar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-10">
+      <a href="#" class="bg-gray-900 text-white px-6 py-2 rounded-md hover:bg-gray-800">Ver Todos los Productos</a>
+    </div>
+  </section>
+
+  <!-- Suscripción -->
+  <section class="bg-linear-to-r from-indigo-600 to-purple-600 text-white text-center py-16 px-6">
+    <h3 class="text-2xl font-bold mb-4">Mantente al día con TechStore Pro</h3>
+    <p class="mb-6">Recibe las últimas ofertas y novedades tecnológicas</p>
+    <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
+      <input type="email" placeholder="Tu email" class="w-full px-4 py-2 rounded-md text-gray-900 focus:outline-none">
+      <button type="submit" class="bg-white text-indigo-700 px-6 py-2 rounded-md font-semibold hover:bg-gray-100">Suscribirse</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-10 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-8">
+      <div>
+        <h4 class="text-white font-bold mb-3">TechStore Pro</h4>
+        <p class="text-sm">Tu tienda tecnológica de confianza con los mejores productos y precios.</p>
+      </div>
+
+      <div>
+        <h5 class="text-white font-semibold mb-3">Enlaces</h5>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white">Inicio</a></li>
+          <li><a href="#" class="hover:text-white">Productos</a></li>
+          <li><a href="#" class="hover:text-white">Categorías</a></li>
+          <li><a href="#" class="hover:text-white">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="text-white font-semibold mb-3">Atención</h5>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white">Envíos</a></li>
+          <li><a href="#" class="hover:text-white">Devoluciones</a></li>
+          <li><a href="#" class="hover:text-white">Garantías</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5 class="text-white font-semibold mb-3">Legal</h5>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white">Privacidad</a></li>
+          <li><a href="#" class="hover:text-white">Términos</a></li>
+          <li><a href="#" class="hover:text-white">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="text-center text-sm mt-8 border-t border-gray-700 pt-4">
+      © 2025 TechStore Pro. Todos los derechos reservados.
+    </div>
+  </footer>
+   <script src="../js/main.js"></script>
+</script>
+</body>
+</html>
+
+
